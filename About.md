@@ -1,5 +1,4 @@
 # Welcome to the Voidlinux-Post-Install-TUI wiki!
-## About 
 This is a collection of BASH scripts that aims to aid in setting up and maintaining voidlinux.
 
 I use whiptale TUI for the user interface. This allows it to run not only on your terminal emulator, but also when you don't have a X11 or Wayland session. 
